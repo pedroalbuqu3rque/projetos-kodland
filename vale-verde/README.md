@@ -2,6 +2,8 @@
 
 Vale Verde é um jogo 2D de exploração e construção inspirado no Minecraft. Você começa com a mochila vazia e precisa encontrar madeira e pedra pelo vale para construir seu primeiro abrigo.
 
+<img width="1284" height="841" alt="image" src="https://github.com/user-attachments/assets/089a43e3-d327-4208-9926-6b49de1336a1" />
+
 O mapa tem uma pequena planta que indica onde colocar cada material. São sete blocos de madeira e quatro de pedra, e a entrada precisa permanecer livre. Se você colocar um bloco no lugar errado, pode retirá-lo e reaproveitar o material.
 
 ## Como jogar
