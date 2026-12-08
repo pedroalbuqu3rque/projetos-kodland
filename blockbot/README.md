@@ -2,6 +2,8 @@
 
 No BlockBot, você programa um pequeno robô para coletar cristais, desviar de obstáculos e construir estruturas. Em vez de controlar seus movimentos diretamente, você escolhe as instruções que ele deve seguir e acompanha o resultado no mapa.
 
+<img width="1287" height="839" alt="image" src="https://github.com/user-attachments/assets/cc4a520c-8598-43b6-a324-ca092c262f44" />
+
 O jogo foi feito em Python com Pygame e tem cinco fases. As primeiras trabalham com sequências de comandos; nas últimas, os laços de repetição ajudam a resolver construções maiores sem precisar escrever a mesma instrução várias vezes.
 
 ## Como jogar
