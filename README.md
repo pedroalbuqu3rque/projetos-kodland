@@ -7,7 +7,7 @@ Este repositório reúne dois jogos feitos em Python com Pygame, inspirados em a
 - [Vale Verde](vale-verde/): jogo 2D de exploração, coleta de recursos e construção.
 - [BlockBot](blockbot/): jogo de lógica com cinco fases, no qual um robô executa comandos e laços de repetição.
 
-Os dois jogos funcionam de forma independente, sem precisar instalar o Minecraft. Cada pasta contém as instruções para jogar, o código-fonte e os testes das regras do jogo.
+Os dois jogos funcionam de forma independente. Cada pasta contém as instruções para jogar, o código-fonte e os testes das regras do jogo.
 
 ## Experimento complementar
 
