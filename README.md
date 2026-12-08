@@ -1,18 +1,41 @@
-# Jogos e programação
+# Vale Verde
 
-Este repositório reúne dois jogos feitos em Python com Pygame, inspirados em algumas das mecânicas do Minecraft. No Vale Verde, o jogador explora o mapa e reúne materiais para construir um abrigo. No BlockBot, a construção depende de uma sequência de instruções programadas pelo jogador.
+Vale Verde é um jogo 2D de exploração e construção inspirado no Minecraft. Você começa com a mochila vazia e precisa encontrar madeira e pedra pelo vale para construir seu primeiro abrigo.
 
-## Projetos
+O mapa tem uma pequena planta que indica onde colocar cada material. São sete blocos de madeira e quatro de pedra, e a entrada precisa permanecer livre. Se você colocar um bloco no lugar errado, pode retirá-lo e reaproveitar o material.
 
-- [Vale Verde](vale-verde/): jogo 2D de exploração, coleta de recursos e construção.
-- [BlockBot](blockbot/): jogo de lógica com cinco fases, no qual um robô executa comandos e laços de repetição.
+## Como jogar
 
-Os dois jogos funcionam de forma independente, sem precisar instalar o Minecraft. Cada pasta contém as instruções para jogar, o código-fonte e os testes das regras do jogo.
+| Controle | Ação |
+| --- | --- |
+| WASD ou setas | Mover o personagem |
+| Clique esquerdo | Coletar recursos ou retirar blocos |
+| Clique direito | Colocar um bloco |
+| 1 / 2 | Selecionar madeira ou pedra |
+| Roda do mouse | Alternar o material selecionado |
+| Esc | Pausar ou retomar a partida |
 
-## Experimento complementar
+Para coletar ou construir, fique ao lado da célula desejada. Também é possível trocar de material clicando diretamente na mochila. Quando o abrigo estiver pronto, o jogo mostra as estatísticas da partida.
 
-O [Agent Builder](agent-builder/) é um pequeno exercício de construção automatizada para o Minecraft Education. O projeto inclui um script para o MakeCode e um simulador em Python que permite explorar a lógica da construção pelo terminal.
+## Como executar
 
-## Executando os jogos
+Instale o [Python](https://www.python.org/downloads/) (recomenda-se a versão 3.10 a 3.13). No Windows, abra `iniciar.bat`. Se o Pygame ainda não estiver instalado na versão do Python utilizada, o inicializador tentará instalá-lo.
 
-É necessário ter Python instalado. No Windows, abra o arquivo `iniciar.bat` na pasta do jogo escolhido. A primeira instalação do Pygame requer acesso à internet. Também é possível executar os jogos pelo terminal, seguindo as instruções de cada projeto.
+Para executar pelo terminal, entre na pasta do Vale Verde e rode:
+
+```bash
+python -m pip install -r requirements.txt
+python main.py
+```
+
+## Sobre o código
+
+O jogo foi feito em Python com Pygame. O cenário, o personagem e os demais elementos em pixel art são desenhados pelo próprio código, sem arquivos de imagem externos.
+
+O `main.py` cuida da interface, das animações e dos controles. Já o `modelo.py` concentra as regras da movimentação, do inventário e da construção. Essa separação permite testar a missão sem abrir a janela do jogo.
+
+Para executar os testes, na mesma pasta:
+
+```bash
+python -m unittest -v
+```
